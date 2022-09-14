@@ -6,3 +6,4 @@ Load to irssi: `/script load privacy.pl`
 
 Commands:
 * `/privacy` - show us which our channels others will find in our `/whois`
+* `/help privacy` - short help
