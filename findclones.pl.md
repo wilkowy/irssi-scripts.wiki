@@ -5,7 +5,7 @@ Security script to find clones (same ident, host, etc.). Supports multiple netwo
 Load to irssi: `/script load findclones.pl`
 
 Commands:
-* `/findclones -options channel` - find clones globally or on given channel
+* `/findclones -options channel` - find clones globally or on given/active channel
 * `/help findclones` - short help
 
 Options:
