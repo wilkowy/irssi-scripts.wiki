@@ -5,7 +5,7 @@ This is spam script. Use **only** for important announcements (call to action). 
 Load to irssi: `/script load callnicks.pl`
 
 Commands:
-* `/callnicks message` - spams channel with a list of all nicks and sends (optional) message
+* `/callnicks [message]` - spams channel with a list of all nicks and sends (optional) message
 * `/help callnicks` - short help
 
 Settings:
